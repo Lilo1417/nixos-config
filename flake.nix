@@ -10,17 +10,18 @@
   };
 
   outputs = { self, nixpkgs, home-manager, ... }: {
-    nixosConfigurations.nixbox = nixpkgs.lib.nixosSystem {
-      system = "x86_64-linux";
-      modules = [
-        ./hosts/nixbox/configuration.nix
-	home-manager.nixosModules.home-manager
-	{
-	  home-manager.useGlobalPkgs = true;
-	  home-manager.useUserPackages = true;
-	  home-manager.users.lilo = import ./home/lilo.nix;
-	}
-      ];
+    nixosConfigurations = {
+      desktop = nixpkgs.lib.nixosSystem {
+	system = "x86_64-linux";
+	modules = [
+	./hosts/desktop/configuration.nix
+	home-manager.nixosModules.home-manager {
+	    home-manager.useGlobalPkgs = true;
+	    home-manager.useUserPackages = true;
+	    home-manager.users.lilo = import ./home/lilo.nix;
+	  }
+	];
+      };
     };
   };
 }

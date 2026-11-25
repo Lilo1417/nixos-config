@@ -36,14 +36,10 @@
 
   environment.sessionVariables.NIXOS_OZONE_WL = "1";
   environment.shellAliases = {
-    rebuild = "sudo nixos-rebuild switch --flake ~/config/nixos-config#nixbox";
+    rebuild = "sudo nixos-rebuild switch --flake ~/nixos-config#desktop";
   };
   environment.systemPackages = with pkgs; [
     starship
-    wleave
-    quickshell
-    matugen
-    swaync
   ];
 
 

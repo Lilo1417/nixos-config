@@ -11,6 +11,10 @@
 
 
   home.packages = with pkgs; [
+    wleave
+    quickshell
+    matugen
+    tree
     github-cli
     tmux
     ripgrep 
