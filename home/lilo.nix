@@ -1,8 +1,12 @@
 { config, pkgs, ... }:
 {
+  imports = [ ./starship.nix ./dotfiles.nix ./monitors.nix ];
+
   home.username = "lilo";
   home.homeDirectory = "/home/lilo";
   home.stateVersion = "26.05";
+
+  programs.bash.enable = true;
 
   xdg.userDirs = {
     enable = true;
