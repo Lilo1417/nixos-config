@@ -6,4 +6,6 @@
     isNormalUser = true;
     extraGroups = [ "wheel" "networkmanager" ];
   };
+
+  nixpkgs.config.allowUnfree = true;
 }

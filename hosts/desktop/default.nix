@@ -4,7 +4,7 @@
   imports =
     [ 
       ./hardware-configuration.nix
-      ./desktop.nix
+      ./nvidia.nix
       ../../modules/common.nix
       ../../modules/desktop-env.nix
       ../../modules/shell.nix
@@ -13,7 +13,7 @@
   boot.loader.systemd-boot.enable = true;
   boot.loader.systemd-boot.configurationLimit = 10;
   boot.loader.efi.canTouchEfiVariables = true;
-  system.stateVersion = "26.05"
+  system.stateVersion = "26.05";
 
 
   networking.hostName = "desktop";
