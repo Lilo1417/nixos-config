@@ -1,0 +1,11 @@
+[SddmGreeterTheme]
+Name=lessons-theme
+Descritption=Test theme
+Author=lilo
+Copyright=(c) 2026
+License=MIT
+Type=sddm-theme
+version=0.1
+MainScript=Main.qml
+ConfigFile=theme.conf
+QtVersion=6

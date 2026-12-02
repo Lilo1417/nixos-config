@@ -1,0 +1,38 @@
+@import url("/home/lilo/.config/wleave/colors.css");
+window {
+    background-color: rgba(12, 12, 12, 0.8);
+}
+button {
+    color: @inverse_primary;
+    background-color: @on_primary;
+    background-image: none;
+    border: none;
+    padding: 10px;
+    font-family: "3270 Nerd Font";
+}
+button label.action-name {
+    font-size: 24px;
+    font-weight: 400;
+    color: @primary;
+}
+button label.keybind {
+    padding: 2px 8px;
+    border-radius: 4px;
+    font-size: 20px;
+    font-family: "3270 Nerd Font";
+    background-color: "transparent";
+    background-image: none;
+    color: @primary;
+}
+button:hover label.keybind,
+button:focus label.keybind {
+    opacity: 1;
+}
+/* button:focus, */
+/* button:hover { */
+/* } */
+button:active {
+    color: @primary;
+    background-color: @on_primary_fixed;
+    background-image: none;
+}

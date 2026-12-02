@@ -1,0 +1,80 @@
+[config]
+
+[templates.hyprland]
+input_path = '~/.config/matugen/templates/hyprland-colors.lua'
+output_path = '~/.config/hypr/colors/colors.lua' # If using lua config replace *.conf* with *.lua* at the end
+post_hook = 'hyprctl reload'
+
+[templates.gtk3]
+input_path = '~/.config/matugen/templates/gtk.css'
+output_path = '~/.config/gtk-3.0/colors.css'
+post_hook = 'gsettings set org.gnome.desktop.interface gtk-theme ""; gsettings set org.gnome.desktop.interface gtk-theme adw-gtk3-{{mode}}'
+
+[templates.gtk4]
+input_path = '~/.config/matugen/templates/gtk.css'
+output_path = '~/.config/gtk-4.0/colors.css'
+# post_hook = '~/.config/matugen/post-hook-scripts/gtk-themes-reload.sh'
+
+[templates.pywalfox]
+input_path = '~/.config/matugen/templates/pywalfox-colors.json'
+output_path = '~/.cache/wal/colors.json'
+post_hook = '/home/lilo/.local/bin/pywalfox update'
+
+[templates.quickshell]
+input_path = '~/.config/matugen/templates/quickshell.json'
+output_path = '~/.local/state/quickshell/generated/colors.json'
+
+[templates.swaync]
+input_path = "~/.config/matugen/templates/swaync.css"
+output_path = "~/.config/swaync/colors.css"
+post_hook = "swaync-client -rs"
+
+[templates.ghostty]
+input_path = '~/.config/matugen/templates/ghostty'
+output_path = '~/.config/ghostty/themes/Matugen'
+post_hook = 'pkill -SIGUSR2 ghostty'
+
+[templates.wleave]
+input_path = '~/.config/matugen/templates/wleave.css'
+output_path = '~/.config/wleave/colors.css'
+
+[templates.rofi]
+input_path = '~/.config/matugen/templates/rofi-colors.rasi'
+output_path = '~/.config/rofi/colors.rasi'
+
+[templates.sddm]
+input_path = '~/.config/matugen/templates/sddm.conf'
+output_path = '/var/lib/matugen-sddm/theme.conf.user'
+post_hook = 'cp "{{image}}" /var/lib/matugen-sddm/wallpaper.jpg'
+
+[templates.yazi]
+input_path = '~/.config/matugen/templates/yazzi.toml'
+output_path = '~/.config/yazi/theme.toml'
+
+[templates.tmux]
+input_path = '~/.config/matugen/templates/tmux-colors.conf'
+output_path = '~/.config/tmux/generated.conf'
+post_hook = 'tmux source-file ~/.config/tmux/generated.conf'
+
+[templates.qt5ct]
+input_path = '~/.config/matugen/templates/Matugen.colors'
+output_path = '~/.config/qt5ct/colors/matugen.conf'
+
+[templates.qt6ct]
+input_path = '~/.config/matugen/templates/Matugen.colors'
+output_path = '~/.config/qt6ct/colors/matugen.conf'
+post_hook = 'touch ~/.config/qt6ct/qt6ct.conf'
+
+[templates.kvantum]
+input_path = '~/.config/matugen/templates/Kvantum/Matugen.kvconfig'
+output_path = '~/.config/Kvantum/Matugen/Matugen.kvconfig'
+post_hook = 'kvantummanager --set Matugen && dbus-send --session --type=signal /KGlobalSettings org.kde.KGlobalSettings.notifyChange int32:0 int32:0 && systemctl --user restart hyprpolkitagent'
+
+[templates.kvantum_svg]
+input_path = '~/.config/matugen/templates/Kvantum/Matugen.svg'
+output_path = '~/.config/Kvantum/Matugen/Matugen.svg'
+
+[templates.kdeglobals]
+input_path = '~/.config/matugen/templates/kdeglobals'
+output_path = '~/.config/kdeglobals'
+post_hook = "dbus-send --session --type=signal /KGlobalSettings org.kde.KGlobalSettings.notifyChange int32:0 int32:0"

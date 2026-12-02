@@ -1,0 +1,129 @@
+/*
+ * wallpaper-menu.rasi
+ * A rofi theme that turns a normal dmenu list into a grid of
+ * image thumbnails with the filename printed underneath each one.
+ *
+ * Usage: rofi -dmenu -show-icons -theme wallpaper-menu.rasi
+ */
+
+@import "colors.rasi"
+
+configuration {
+    /* Tells rofi to actually render the per-entry icons we pass it.
+     * Without this (or the -show-icons CLI flag) the icon metadata
+     * on each line is parsed but never drawn. */
+    show-icons: true;
+}
+
+* {
+    /* Basic palette - purely cosmetic, tweak freely */
+    font: "3270 Nerd Font Mono";
+    background:                  @on-primary-fixed;
+    background-alt:              @on-primary;
+    foreground:                  @on-surface;
+    selected:                    @inverse-primary;
+    active:                      @on-tertiary;
+    urgent:                      @inverse-primary;
+
+}
+
+window {
+    location: center;
+    anchor: center;
+    fullscreen: false;
+
+    background-color: @background;
+    enabled: true;
+    border-radius: 15px;
+    cursor: "default";
+}
+
+mainbox {
+    children: [ inputbar, listview ];
+    padding: 10px;
+    spacing: 10px;
+    background-color: transparent;
+}
+inputbar {
+    enabled:                     true;
+    spacing:                     10px;
+    padding:                     15px;
+    border-radius:               10px;
+    background-color:            @background-alt;
+    text-color:                  @foreground;
+    children:                    [ "textbox-prompt-colon", "entry" ];
+}
+textbox-prompt-colon {
+    enabled:                     true;
+    expand:                      false;
+    str:                         "";
+    background-color:            inherit;
+    text-color:                  inherit;
+}
+
+entry {
+    enabled:                     true;
+    background-color:            inherit;
+    text-color:                  inherit;
+    cursor:                      text;
+    placeholder:                 "Search";
+    placeholder-color:           inherit;
+}
+
+/*****----- Listview -----*****/
+listview {
+    enabled:                     true;
+    columns:                     4;
+    lines:                       1;
+    cycle:                       true;
+    layout:                      vertical;
+    dynamic:                     true;
+    scrollbar:                   false;
+    layout:                      vertical;
+    reverse:                     false;
+    fixed-height:                true;
+    fixed-columns:               true;
+    
+    spacing:                     10px;
+    background-color:            @background;
+    text-color:                  @foreground;
+    cursor:                      "default";
+}
+
+
+element {
+    /* THE key line for your request: "vertical" stacks the icon
+     * on top and the text underneath it, inside each grid cell.
+     * (the default "horizontal" would put icon-left, text-right,
+     * i.e. a normal list row - not what you want) */
+    orientation: vertical;
+    padding: 6px;
+    border-radius: 8px;
+    background-color: @background;
+}
+
+element normal.urgent,
+element normal.active {
+    background-color: @urgent; /* keep unread/active states from clashing with our colors */
+}
+
+element selected {
+    background-color: @selected;
+}
+
+element-icon {
+    /* This is the actual thumbnail size - the "preview" you asked for.
+     * rofi generates/caches a scaled-down version of the source image
+     * at roughly this size, so it stays fast even with big wallpapers. */
+    size: 220px;
+    horizontal-align: 0.5;
+    background-color: transparent;
+}
+
+element-text {
+    /* The filename (minus extension), centered under the thumbnail */
+    horizontal-align: 0.5;
+    vertical-align: 0.5;
+    background-color: transparent;
+    color: @foreground;
+}

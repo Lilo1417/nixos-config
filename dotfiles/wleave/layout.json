@@ -1,0 +1,36 @@
+{
+    "css": "/home/lilo/.config/wleave/style.css",
+    "button-aspect-ratio": "3/2",
+    "show-keybinds": true,
+    "no-version-info": true,
+    "buttons": [
+        {
+            "label": "shutdown",
+            "action": "systemctl poweroff",
+            "text": "Poweroff",
+            "keybind": "p",
+            "icon": "/usr/share/wleave/icons/shutdown.svg"
+        },
+        {
+            "label": "reboot",
+            "action": "systemctl reboot",
+            "text": "Reboot",
+            "keybind": "r",
+            "icon": "/usr/share/wleave/icons/reboot.svg"
+        },
+        {
+            "label": "suspend",
+            "action": "systemctl suspend && $HOME/.config/quickshell/lockscreen/lock.sh",
+            "text": "Suspend",
+            "keybind": "s",
+            "icon": "/usr/share/wleave/icons/suspend.svg"
+        },
+        {
+            "label": "lock",
+            "action": "hyprlock",
+            "text": "Lock",
+            "keybind": "l",
+            "icon": "/usr/share/wleave/icons/lock.svg"
+        }
+    ]
+}

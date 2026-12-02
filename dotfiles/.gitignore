@@ -1,0 +1,8 @@
+**/*colors*
+!matugen/tmplates/*colors*
+!quickshell/*/Colors.qml
+quickshell/*/.qmlls.ini
+hypr/curback
+hypr/config/specmonitors.lua
+quickshell/bar/local.json
+ghostty/themes/Matugen

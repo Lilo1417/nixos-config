@@ -1,0 +1,30 @@
+import QtQuick
+
+Rectangle {
+    id: button
+
+    implicitWidth: 32 
+    implicitHeight: 24
+    radius: 4
+    color: mouseArea.containsMouse ? "#444444" : "#333333"
+    
+    Text {
+        anchors.centerIn: parent
+        text: "CPU"
+        color: "white"
+        font.pixelSize: 10
+    }
+
+    MouseArea {
+        id: mouseArea
+        anchors.fill: parent
+        hoverEnabled: true
+        onClicked: popup.panelOpen = !popup.panelOpen
+    }
+
+    BarPopup {
+        id: popup
+        anchorItem:button
+        content: SystemPanelContent {}
+    }
+}
