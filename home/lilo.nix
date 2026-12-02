@@ -15,6 +15,7 @@
 
 
   home.packages = with pkgs; [
+    kitty
     wleave
     quickshell
     matugen
