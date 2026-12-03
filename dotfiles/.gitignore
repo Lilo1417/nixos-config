@@ -8,7 +8,7 @@
 
 
 **/*colors*
-!matugen/tmplates/*colors*
+!matugen/templates/*colors*
 !quickshell/*/Colors.qml
 quickshell/*/.qmlls.ini
 hypr/curback
