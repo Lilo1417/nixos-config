@@ -19,6 +19,7 @@
   services.awww.enable = true;
 
   home.packages = with pkgs; [
+    teams-for-linux
     kitty
     wleave
     quickshell
