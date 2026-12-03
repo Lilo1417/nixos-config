@@ -1,12 +1,3 @@
-
-
-
-
-
-
-
-
-
 require("monitors")
 require("config.layout")
 require("config.keybinds")

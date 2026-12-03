@@ -4,7 +4,9 @@
 
 -- Refer to https://wiki.hypr.land/Configuring/Basics/Variables/
 
-local colors = require("colors.colors")
+local ok, colors = pcall(dotfile, os.getenv("HOME") .. "/.cache/matugen/hyprland-colors.lua")
+
+
 hl.config({
     general = {
         gaps_in  = 5,
