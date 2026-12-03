@@ -9,7 +9,7 @@
 set -euo pipefail
 
 # --- config you'll want to edit -------------------------------------------
-wallpaper_dir="$HOME/.config/hypr/backgrounds"
+wallpaper_dir="$HOME/.config/hypr/backgrounds/"
 theme_file="$HOME/.config/rofi/wallpaper-menu.rasi"
 # ---------------------------------------------------------------------------
 
@@ -20,7 +20,7 @@ theme_file="$HOME/.config/rofi/wallpaper-menu.rasi"
 # formatted entries straight into rofi afterwards - never storing the NUL
 # bytes inside a variable.
 
-declare -A path_for_name
+declare -A path_for_name=()
 
 # `< <(...)` is process substitution, NOT a pipe, so this while-loop runs
 # in the current shell and path_for_name survives after the loop ends.

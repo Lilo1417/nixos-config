@@ -1,4 +1,13 @@
-require("config.monitors")
+
+
+
+
+
+
+
+
+
+require("monitors")
 require("config.layout")
 require("config.keybinds")
 require("config.autostart")

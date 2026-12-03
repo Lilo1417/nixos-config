@@ -13,6 +13,10 @@
     createDirectories = true;
   };
 
+  services.swaync = {
+    enable = true;
+  };
+  services.awww.enable = true;
 
   home.packages = with pkgs; [
     kitty

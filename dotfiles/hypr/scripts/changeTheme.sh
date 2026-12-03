@@ -1,4 +1,4 @@
-#!/bin/bash
+#!/usr/bin/env bash
 
 awww img --transition-type wipe --transition-angle 30 $1 
 

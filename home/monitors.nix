@@ -33,6 +33,6 @@ in
     description = "Monitors for this host, written to ~/.config/hypr/monitors.lua.";
   };
 
-  config.xdg.configFile."hypr/monitors.lua".text =
+    config.xdg.configFile."hypr/monitors.lua".text =
     lib.concatMapStringsSep "\n" toLua config.my.monitors + "\n";
 }
