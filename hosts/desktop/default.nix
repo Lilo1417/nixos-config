@@ -8,6 +8,7 @@
       ../../modules/common.nix
       ../../modules/desktop-env.nix
       ../../modules/shell.nix
+      ../../modules/firefox.nix
     ];
 
   boot.loader.systemd-boot.enable = true;
