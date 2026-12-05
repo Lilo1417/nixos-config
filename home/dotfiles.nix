@@ -1,11 +1,3 @@
-
-
-
-
-
-
-
-
 { ... }: {
   xdg.configFile = {
     # Hyprland
@@ -14,7 +6,7 @@
     "hypr/scripts".source = ../dotfiles/hypr/scripts;
     "hypr/backgrounds".source = ../dotfiles/hypr/backgrounds;
     # Rest
-    "ghostty".source = ../dotfiles/ghostty;
+    "ghostty/config".source = ../dotfiles/ghostty/config;
     "matugen".source = ../dotfiles/matugen;
     "qt5ct".source = ../dotfiles/qt5ct;
     "qt6ct".source = ../dotfiles/qt6ct;

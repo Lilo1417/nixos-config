@@ -7,7 +7,7 @@
  * Rofi Version: 1.7.3
  **/
 
-@import "colors.rasi"
+@import "/home/lilo/.cache/matugen/rofi.rasi"
 /*****----- Configuration -----*****/
 configuration {
 	modi:                       "drun,run,filebrowser,window";

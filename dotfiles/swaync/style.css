@@ -6,7 +6,7 @@
 /* @define-color current-line rgb(68, 71, 90); */
 /* @define-color comment rgb(98, 114, 164); */
 
-@import url("./colors.css");
+@import url("/home/lilo/.cache/matugen/swaync.css");
 
 .notification-row {
   transition: all 200ms ease;
