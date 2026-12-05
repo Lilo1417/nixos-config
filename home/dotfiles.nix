@@ -6,7 +6,7 @@
     "hypr/scripts".source = ../dotfiles/hypr/scripts;
     "hypr/backgrounds".source = ../dotfiles/hypr/backgrounds;
     # Rest
-    "ghostty/config".source = ../dotfiles/ghostty/config;
+    "ghostty/config.ghostty".source = ../dotfiles/ghostty/config.ghostty;
     "matugen".source = ../dotfiles/matugen;
     "qt5ct".source = ../dotfiles/qt5ct;
     "qt6ct".source = ../dotfiles/qt6ct;
