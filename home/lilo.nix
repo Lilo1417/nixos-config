@@ -19,6 +19,8 @@
   services.awww.enable = true;
 
   home.packages = with pkgs; [
+    nemo
+    keepassxc
     hyprshot
     steam
     teams-for-linux
