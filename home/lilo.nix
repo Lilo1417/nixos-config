@@ -7,6 +7,15 @@
   home.stateVersion = "26.05";
 
   programs.bash.enable = true;
+  programs.neovim = {
+      enable = true;
+      plugins = with pkgs.vimPlugins; [
+        cyberdream-nvim
+      ];
+      extraLuaConfig = ''
+        vim.cmd.colorscheme("cyberdream")
+      '';
+  };
 
   xdg.userDirs = {
     enable = true;
@@ -19,6 +28,7 @@
   services.awww.enable = true;
 
   home.packages = with pkgs; [
+    yazi
     gnome-clocks
     wiremix
     nemo
@@ -40,10 +50,10 @@
     fzf 
     btop 
     jq 
-    neovim
     rofi
     quickshell
     ghostty
     firefox
   ];
 }
+
