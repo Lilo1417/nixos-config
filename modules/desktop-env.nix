@@ -38,6 +38,15 @@
   };
   environment.systemPackages = with pkgs; [
     starship
+    (texlive.combine {
+      inherit (texlive)
+        scheme-full 
+        latexmk        
+        latexindent   
+        chktex       
+        ;
+    })
+    zathura
   ];
 
 
