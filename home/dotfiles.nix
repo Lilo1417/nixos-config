@@ -14,5 +14,6 @@
     "rofi".source = ../dotfiles/rofi;
     "swaync".source = ../dotfiles/swaync;
     "wleave".source = ../dotfiles/wleave;
+    "nvim".source = ../dotfiles/nvim;
   };
 }
