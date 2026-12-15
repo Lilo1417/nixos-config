@@ -7,12 +7,12 @@
 
 -- Example window rules that are useful
 
-hl.workspace_rule({ workspace = "1", persistent = true, default = true, on_created_empty = "ghostty" })
-hl.workspace_rule({ workspace = "2", persistent = true, on_created_empty = "firefox &" })
-hl.workspace_rule({ workspace = "3", persistent = true })
-hl.workspace_rule({ workspace = "4", persistent = true })
-hl.workspace_rule({ workspace = "5", persistent = true })
-hl.workspace_rule({ workspace = "6", persistent = true })
+hl.workspace_rule({ workspace = "1", persistent = true, default = true, on_created_empty = "ghostty", monitor = "DP-1"})
+hl.workspace_rule({ workspace = "2", persistent = true, on_created_empty = "firefox &", monitor = "DP-3"})
+hl.workspace_rule({ workspace = "3", persistent = true, monitor = "DP-1" })
+hl.workspace_rule({ workspace = "4", persistent = true, monitor = "DP-3" })
+hl.workspace_rule({ workspace = "5", persistent = true, monitor = "DP-1" })
+hl.workspace_rule({ workspace = "6", persistent = true, monitor = "DP-3" })
 
 local suppressMaximizeRule = hl.window_rule({
     -- Ignore maximize requests from all apps. You'll probably like this.

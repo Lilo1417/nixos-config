@@ -28,7 +28,7 @@
   services.awww.enable = true;
 
   home.packages = with pkgs; [
-    zotero
+    jabref
     yazi
     gnome-clocks
     wiremix
