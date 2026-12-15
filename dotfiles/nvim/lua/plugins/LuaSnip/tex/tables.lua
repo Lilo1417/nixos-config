@@ -1,3 +1,7 @@
+local ls = require("luasnip")
+local s, t, i, f, d = ls.snippet, ls.text_node, ls.insert_node, ls.function_node, ls.dynamic_node
+local fmta = require("luasnip.extras.fmt").fmta
+
 local function table_body(_, parent)
     local rows = tonumber(parent.captures[1])
     local cols = tonumber(parent.captures[2])
@@ -12,7 +16,7 @@ local function table_body(_, parent)
             end
         end
         if r< rows then
-            table.insert(nodes, t({ "\\\\ \\hline" ""}))
+            table.insert(nodes, t({ " \\\\ \\hline", ""}))
         else
             table.insert(nodes, t(" \\\\"))
         end
@@ -21,18 +25,18 @@ local function table_body(_, parent)
     return require("luasnip").snippet_node(nil, nodes)
 end
 return {
-    s({ trig= "tbb(%d+)x(%d+)", regTrig = true, wordTrig = false, snippetType = "autosnippet"},
+    s({ trig= "tab(%d+)x(%d+)", regTrig = true, wordTrig = false, snippetType = "snippet"},
     fmta(
         [[
             \begin{tabular}{<>}
                 \hline
                 <>
                 \hline
-            \en{tabular}
+            \end{tabular}
         ]],
         {
             f(function(_, snip)
-                return "|" .. string.rep("c|", tonumber(snip.caputres[2]))
+                return "|" .. string.rep("c|", tonumber(snip.captures[2]))
             end),
             d(1, table_body),
         }
