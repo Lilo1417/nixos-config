@@ -19,6 +19,7 @@
   services.awww.enable = true;
 
   home.packages = with pkgs; [
+    gnome-clocks
     wiremix
     nemo
     keepassxc
