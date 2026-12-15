@@ -47,7 +47,7 @@ s({trig = "cpa", snippetType="autosnippet"},
     {}
     )
 ),
-s({trig = "tb", snippetType="autosnippet"},
+s({trig = "ttb", snippetType="autosnippet"},
   fmta("\\indent",
     {}
     )

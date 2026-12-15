@@ -8,9 +8,9 @@ end
 
 return {
 -- Combining text and insert nodes to create basic LaTeX commands
-s({trig="tt", dscr="Expands 'tt' into '\texttt{}'", snippetType="autosnippet"},
+s({trig="ttx", dscr="Expands 'ttx' into '\textt{}'", snippetType="autosnippet"},
   fmta(
-    "\\texttt{<>}",
+    "\\textt{<>}",
     { i(1) }
   )
 ),
