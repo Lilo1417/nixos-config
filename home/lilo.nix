@@ -28,6 +28,18 @@
   services.awww.enable = true;
 
   home.packages = with pkgs; [
+    (python3.withPackages (ps: with ps; [
+      scipy
+      numpy
+      matplotlib
+      pandas
+      # pyco2sys
+    ]))
+    discord
+    r2modman
+    pwvucontrol
+    iwd
+    unzip
     jabref
     yazi
     gnome-clocks
