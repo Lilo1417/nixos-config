@@ -24,6 +24,7 @@
     allowedUDPPorts = [ 5055 5056 5058 27000 27001 27002 47777 ];
     # or ranges:
     # allowedUDPPortRanges = [ { from = 27000; to = 27002; } ];
+    interfaces."enp6s0f3u1c2".allowedTCPPorts = [ 5900 ];
   };
 
   home-manager = {

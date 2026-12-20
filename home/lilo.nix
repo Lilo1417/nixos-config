@@ -36,6 +36,8 @@
       pandas
       # pyco2sys
     ]))
+    thunderbird
+    sshfs
     godot
     localsend
     discord
