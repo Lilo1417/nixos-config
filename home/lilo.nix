@@ -27,6 +27,7 @@
   };
   services.awww.enable = true;
 
+
   home.packages = with pkgs; [
     (python3.withPackages (ps: with ps; [
       scipy
@@ -35,6 +36,8 @@
       pandas
       # pyco2sys
     ]))
+    godot
+    localsend
     discord
     r2modman
     pwvucontrol

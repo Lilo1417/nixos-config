@@ -20,6 +20,11 @@
 
   networking.hostName = "desktop";
   networking.networkmanager.enable = true;
+  networking.firewall = {
+    allowedUDPPorts = [ 5055 5056 5058 27000 27001 27002 47777 ];
+    # or ranges:
+    # allowedUDPPortRanges = [ { from = 27000; to = 27002; } ];
+  };
 
   home-manager = {
     useGlobalPkgs = true;
