@@ -36,6 +36,7 @@
       pandas
       # pyco2sys
     ]))
+    fadein
     thunderbird
     sshfs
     godot
