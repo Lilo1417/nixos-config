@@ -36,6 +36,7 @@
       pandas
       # pyco2sys
     ]))
+    bluetui
     fadein
     thunderbird
     sshfs
